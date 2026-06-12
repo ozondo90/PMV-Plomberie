@@ -1,0 +1,6 @@
+{
+  "name": "PMV Plomberie Inc.",
+  "description": "Landing page de PMV Plomberie Inc., entreprise d'élites de plomberie certifiée CMMTQ.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
